@@ -1,1 +1,1 @@
-Welcome to the git_practice wiki!
+[練習ページ](https://github.com/01hayakawa/git_practice/wiki/%E7%B7%B4%E7%BF%92%E3%83%9A%E3%83%BC%E3%82%B8)
